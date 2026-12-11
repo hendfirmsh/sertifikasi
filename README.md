@@ -92,5 +92,3 @@ sertifikasi/
 - [Learning path](https://university.yugabyte.com/pages/learning-paths)
 - [Dokumentasi YugabyteDB](https://docs.yugabyte.com/)
 - [Credential wallet](https://www.credential.net/profile/hendrikfirmansyah534876/wallet)
-
-Daftar tautan lengkap ada di [documentation/references.md](documentation/references.md).
