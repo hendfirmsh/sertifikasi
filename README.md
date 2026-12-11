@@ -24,7 +24,7 @@ Dokumen di sini bukan salinan materi course. Setiap file adalah rangkuman yang s
 
 ## Track Sertifikasi
 
-Yugabyte University menyusun materinya dalam beberapa learning path. Status di bawah ini mengacu pada isi credential wallet per 11 Desember 2026.
+Yugabyte University menyusun materinya dalam beberapa learning path. Status di bawah ini mengacu pada isi credential wallet per 10 Desember 2026.
 
 | Track | Kode | Isi | Status |
 | --- | --- | --- | --- |
