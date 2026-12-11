@@ -1,6 +1,6 @@
 # Sertifikasi YugabyteDB University
 
-Repositori ini berisi dokumentasi pembelajaran dan bukti sertifikasi **YugabyteDB University** yang saya ikuti sebagai mahasiswa S1 Informatika. Isinya berupa rangkuman materi tiap course, catatan latihan, dan tautan verifikasi badge digital yang sudah diterbitkan.
+Repositori ini berisi dokumentasi pembelajaran dan bukti sertifikasi **YugabyteDB University** yang saya ikuti . Isinya berupa rangkuman materi tiap course, catatan latihan, dan tautan verifikasi badge digital yang sudah diterbitkan.
 
 Dokumen di sini bukan salinan materi course. Setiap file adalah rangkuman yang saya susun sendiri setelah menyelesaikan course terkait, dan setiap klaim dibatasi pada apa yang tercatat di credential wallet atau halaman resmi Yugabyte University.
 
@@ -36,11 +36,11 @@ Yugabyte University menyusun materinya dalam beberapa learning path. Status di b
 
 | No | Course | Kode | Tanggal Badge | Tautan Verifikasi |
 | --- | --- | --- | --- | --- |
-| 1 | Introduction to Distributed SQL | UCF100 | 11 Desember 2026 | [Credential](https://www.credential.net/59a43316-cb1b-47a9-9fe0-3687b042395c) |
-| 2 | Introduction to YugabyteDB | UCF101 | 11 Desember 2026 | [Credential](https://www.credential.net/fc343c87-0f5e-463d-a609-abae4c24035d) |
-| 3 | YugabyteDB Managed Basics | UCF091 | 11 Desember 2026 | [Credential](https://www.credential.net/463e87e3-b388-405b-b800-e979ffb5a8ea) |
-| 4 | YugabyteDB Basics of Distributed SQL Exam | UCF102E | 11 Desember 2026 | [Credential](https://www.credential.net/9cfb82d8-2e79-483f-aac0-1d4499dbdc74) |
-| 5 | YSQL Exercises: Simple queries | YSQLE01 | 11 Desember 2026 | [Credential](https://www.credential.net/b2ff3887-7e6f-4460-99af-bf55ab358cf1) |
+| 1 | Introduction to Distributed SQL | UCF100 | 10 Desember 2026 | [Credential](https://www.credential.net/59a43316-cb1b-47a9-9fe0-3687b042395c) |
+| 2 | Introduction to YugabyteDB | UCF101 | 10 Desember 2026 | [Credential](https://www.credential.net/fc343c87-0f5e-463d-a609-abae4c24035d) |
+| 3 | YugabyteDB Managed Basics | UCF091 | 10 Desember 2026 | [Credential](https://www.credential.net/463e87e3-b388-405b-b800-e979ffb5a8ea) |
+| 4 | YugabyteDB Basics of Distributed SQL Exam | UCF102E | 10 Desember 2026 | [Credential](https://www.credential.net/9cfb82d8-2e79-483f-aac0-1d4499dbdc74) |
+| 5 | YSQL Exercises: Simple queries | YSQLE01 | 10 Desember 2026 | [Credential](https://www.credential.net/b2ff3887-7e6f-4460-99af-bf55ab358cf1) |
 
 ## Sertifikat
 
