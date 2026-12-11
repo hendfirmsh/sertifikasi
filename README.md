@@ -60,6 +60,7 @@ Progres per item ada di [learning-progress.md](learning-progress.md).
 sertifikasi/
 ├── README.md
 ├── learning-progress.md
+├── .gitignore
 ├── 01-basics-of-distributed-sql/
 │   ├── README.md
 │   ├── exam.md
